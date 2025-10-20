@@ -113,8 +113,8 @@ jupyter notebook proyecto_final.ipynb
 ## 👤 Autor
 
 **Tu Nombre**
-- GitHub: [@tu_usuario](https://github.com/tu_usuario)
-- LinkedIn: [Tu Perfil](https://linkedin.com/in/tu-perfil)
+- GitHub: [@angelpriest](https://github.com/angelpriest)
+- LinkedIn: [Angel Rivera](www.linkedin.com/in/angel-rivera-bi-ds)
 
 ## 📄 Licencia
 
@@ -123,7 +123,3 @@ Este proyecto está bajo la Licencia MIT - ver el archivo [LICENSE](LICENSE) par
 ## 🙏 Agradecimientos
 
 Proyecto desarrollado como parte del Bootcamp de Data Science.
-
----
-
-⭐ Si este proyecto te resulta útil, ¡no olvides darle una estrella en GitHub!

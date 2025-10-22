@@ -185,6 +185,7 @@ accumulated_data AS (
 		measure_traveled,
 		profundity_wear,
 		last_inspection,
+		month_inspection,
 		SUM(coalesce(measure_traveled,0)) OVER (
 			PARTITION BY tire_id,life,status
 			ORDER BY month_inspection
